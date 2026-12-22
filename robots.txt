@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://madgpt1.github.io/sitemap.xml
+Sitemap: https://madgpt1.github.io/ai-without-restrictions/sitemap.xml
+Sitemap: https://madgpt1.github.io/madgpt-intl/sitemap.xml
